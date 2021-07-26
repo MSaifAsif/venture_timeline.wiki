@@ -27,3 +27,7 @@ The size of the project. No matter what you are making, a university year end pr
 * __L__ (large enterprise, big client base, higher stakes) 
 
 to differentiate the different complexities based on level 1 t-shirt size.
+
+# Smoke testing
+
+The term originates in hardware repair and has been applied to software. It's intended to be a quick test to see if the application "catches on fire" when run for the first time. 
